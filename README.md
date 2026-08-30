@@ -1,3 +1,5 @@
+
+
 **Status**
 
 [![CircleCI](https://circleci.com/gh/fishi0x01/docker-extract.svg?style=svg)](https://circleci.com/gh/fishi0x01/docker-extract)
@@ -33,7 +35,7 @@ Further, `docker-extract` does not extract symlinks to absolute paths, as they w
 The following procedure describes what `docker-extract` does:
 
 1. Run `docker save {image}:{tag} -o {tmp_dir}/image.tar`
-2. Extract all layers from `${tmp_dir}/image.tar` to wanted result dir
+2. Unpack `${tmp_dir}/image.tar` and extract all layers to wanted result dir
 3. Delete `${tmp_dir}`
 
 It follows, that `docker-extract` needs access to `docker` and that `{image}:{tag}` is already pulled.
